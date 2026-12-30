@@ -7,3 +7,5 @@ export function span(hours: number) { const h = Math.abs(hours); return h < 1 ? 
 const f = (o: Intl.DateTimeFormatOptions) => { const x = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', ...o }); return (t: number) => x.format(t) }
 export const day = f({ day: 'numeric', month: 'short', year: 'numeric' }), when = f({ day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })
 export const low = (s: string) => s[0].toLowerCase() + s.slice(1)
+/** The page that lists every industry. Each industry's own address opens straight into it, so the way back has to be a full address. */
+export const HUB = process.env.VERCEL ? 'https://industry-crms.vercel.app' : '/'
