@@ -5,7 +5,7 @@ export const pct = (x: number | null) => x === null ? 'Too few' : Math.round(x *
 export function rs(n: number | null) { if (n === null) return 'Too few'; const a = Math.abs(n); return '₹' + (a >= 1e7 ? (n / 1e7).toFixed(a >= 1e8 ? 0 : 1) + ' crore' : a >= 1e5 ? (n / 1e5).toFixed(a >= 1e6 ? 0 : 1) + ' lakh' : Math.round(n).toLocaleString('en-IN')) }
 export function span(hours: number) { const h = Math.abs(hours); return h < 1 ? Math.max(1, Math.round(h * 60)) + ' min' : h < 48 ? Math.round(h) + (Math.round(h) === 1 ? ' hour' : ' hours') : Math.round(h / 24) + ' days' }
 const f = (o: Intl.DateTimeFormatOptions) => { const x = new Intl.DateTimeFormat('en-IN', { timeZone: 'Asia/Kolkata', ...o }); return (t: number) => x.format(t) }
-export const day = f({ day: 'numeric', month: 'short', year: 'numeric' }), when = f({ day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })
+export const today = f({ weekday: 'long', day: 'numeric', month: 'long' }), day = f({ day: 'numeric', month: 'short', year: 'numeric' }), when = f({ day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' })
 export const low = (s: string) => s[0].toLowerCase() + s.slice(1)
 /** The page that lists every industry. Each industry's own address opens straight into it, so the way back has to be a full address. */
 export const HUB = process.env.VERCEL ? 'https://industry-crms.vercel.app' : '/'

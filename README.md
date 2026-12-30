@@ -16,11 +16,12 @@ The six share one site and one set of code. No sign-in is needed. Every visitor 
 ## What to try
 
 1. **Today** lists who to call, which messages are ready and who may leave.
-2. **Funnel** says which stage to fix first. Press any stage to see the reasons people gave, and what the numbers suggest.
-3. **Channels** follows each channel to the customers who stayed. The cheapest lead is rarely the cheapest customer. Open a channel and press *Send a test lead*.
-4. **After the sale** uses each industry’s own yardstick, such as 13th-month persistency for life insurance.
-5. **Reminders** changes who is contacted, when, and in what words.
-6. **Why it works this way** explains the choices for that industry, with sources.
+2. **Pipeline** is a board. Drag a card to the next stage, or to the bottom of the screen if the person was lost.
+3. **Funnel** says which stage to fix first. Press any stage to see the reasons people gave, and what the numbers suggest.
+4. **Channels** follows each channel to the customers who stayed. The cheapest lead is rarely the cheapest customer. Open a channel and press *Send a test lead*.
+5. **After the sale** uses each industry’s own yardstick, such as 13th-month persistency for life insurance.
+6. **Reminders** changes who is contacted, when, and in what words.
+7. **Why it works this way** explains the choices for that industry, with sources.
 
 ## How the thinking works
 
@@ -32,7 +33,7 @@ The six share one site and one set of code. No sign-in is needed. Every visitor 
 
 ## How it is built
 
-Next.js 16 and TypeScript, with no other libraries at run time apart from a font. An industry is one file in [`lib/industries`](lib/industries), and the screens never mention an industry by name. Adding a seventh means writing one more file.
+Next.js 16 and TypeScript, with no other libraries at run time apart from a font and icons. An industry is one file in [`lib/industries`](lib/industries), and the screens never mention an industry by name. Adding a seventh means writing one more file.
 
 | Where | What |
 |---|---|
@@ -41,7 +42,7 @@ Next.js 16 and TypeScript, with no other libraries at run time apart from a font
 | `lib/nudges.ts` | Who should be contacted, when, and what stops it |
 | `lib/inbound.ts` | Reads leads from Meta, Google, Shopify, call systems and ordinary forms |
 | `lib/sample.ts` | Invents the people |
-| `tests/` | 24 tests, and a check that opens all 282 screens |
+| `tests/` | 24 tests, and a check that opens all 318 screens |
 
 `npm ci`, then `npm run check`, or `npm run build` and `npm start`.
 

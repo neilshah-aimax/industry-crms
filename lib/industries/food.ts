@@ -2,7 +2,7 @@ import { d, loss, team, tell, type Industry } from '../types.ts'
 import { meta, privacy, wrong } from './shared.ts'
 export const food: Industry = {
   key: 'food', name: 'Restaurant chain', app: 'Restaurant CRM', host: 'restaurant-crm-demo', line: 'The first visit is luck and location. The second visit is the business.',
-  person: 'guest', people: 'guests', colour: { main: '#c98a1b', deep: '#6b4300', pale: '#fbf1dc', go: '#f29a5c' },
+  person: 'guest', people: 'guests', icon: 'food', colour: { main: '#9c5508', deep: '#6b4300', pale: '#fbf2e4' },
   owners: ['Bandra outlet', 'Powai outlet', 'Koramangala outlet', 'Baner outlet', 'Delivery desk'], places: { label: 'Outlet', list: ['Bandra', 'Powai', 'Koramangala', 'Baner'] }, span: 300,
   journeys: [
     { key: 'dine', name: 'Eating in', about: 'From an unknown visitor to a guest with a name', worth: 'Bill per visit', value: [450, 4200], share: 3,

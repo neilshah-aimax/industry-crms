@@ -36,7 +36,8 @@ export type Source = { title: string; text: string; from: string; url: string }
 export type Industry = {
   key: string; name: string; app: string; host: string; line: string
   person: string; people: string        // what this industry calls a customer
-  colour: { main: string; deep: string; pale: string; go: string }
+  icon: 'bank' | 'umbrella' | 'growth' | 'bag' | 'heart' | 'food'
+  colour: { main: string; deep: string; pale: string }
   owners: string[]; places: { label: string; list: string[] }
   span: number                          // days of sample history
   journeys: Journey[]; channels: Channel[]; details: Detail[]

@@ -2,7 +2,7 @@ import { d, loss, team, tell, type Industry } from '../types.ts'
 import { calling, google, meta, noAnswer, privacy, reply, wrong } from './shared.ts'
 export const bank: Industry = {
   key: 'bank', name: 'Retail bank', app: 'Retail Bank CRM', host: 'bank-crm-demo', line: 'An account that is opened but never used is not a customer. This funnel ends at the first month of real use.',
-  person: 'customer', people: 'customers', colour: { main: '#3f6fd8', deep: '#1f3f8f', pale: '#eaf0fd', go: '#f2b84b' },
+  person: 'customer', people: 'customers', icon: 'bank', colour: { main: '#2a56c6', deep: '#1f3f8f', pale: '#edf2fd' },
   owners: ['Contact centre', 'Branch, Andheri', 'Branch, Pune Camp', 'Branch, Indore', 'Loan desk'], places: { label: 'City', list: ['Mumbai', 'Pune', 'Indore', 'Nagpur', 'Surat', 'Jaipur'] }, span: 900,
   journeys: [
     { key: 'savings', name: 'Savings and salary accounts', about: 'From first enquiry to an account someone really uses', worth: 'Expected balance', value: [8000, 220000], share: 3,
