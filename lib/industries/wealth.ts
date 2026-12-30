@@ -1,7 +1,7 @@
 import { d, loss, team, tell, type Industry } from '../types.ts'
 import { calling, google, meta, noAnswer, privacy, reply, wrong } from './shared.ts'
 export const wealth: Industry = {
-  key: 'wealth', name: 'Wealth management', app: 'Wealth CRM', host: 'wealth-crm-demo', line: 'Clients rarely leave over one bad quarter. They leave after a fall in the market when nobody called.',
+  key: 'wealth', name: 'Wealth management', app: 'Wealth CRM', host: 'wealth-management-crm-demo', line: 'Clients rarely leave over one bad quarter. They leave after a fall in the market when nobody called.',
   person: 'client', people: 'clients', colour: { main: '#2f8f83', deep: '#0f544c', pale: '#e6f4f1', go: '#e9b44c' },
   owners: ['Meher (relationship manager)', 'Kunal (relationship manager)', 'Digital desk', 'Family office desk'], places: { label: 'City', list: ['Mumbai', 'Bengaluru', 'Delhi', 'Pune', 'Chennai', 'Ahmedabad'] }, span: 1300,
   journeys: [

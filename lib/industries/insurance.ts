@@ -1,7 +1,7 @@
 import { d, loss, team, tell, type Industry } from '../types.ts'
 import { calling, google, meta, noAnswer, privacy, reply, wrong } from './shared.ts'
 export const insurance: Industry = {
-  key: 'insurance', name: 'Insurance company', app: 'Insurance CRM', host: 'insurance-crm-demo', line: 'A policy can be handed back in the first 30 days, and half of life policies stop within five years. So the sale is only the start.',
+  key: 'insurance', name: 'Insurance company', app: 'Insurance CRM', host: 'insurance-company-crm-demo', line: 'A policy can be handed back in the first 30 days, and half of life policies stop within five years. So the sale is only the start.',
   person: 'policyholder', people: 'policyholders', colour: { main: '#8a5bc7', deep: '#4f2a86', pale: '#f3edfb', go: '#f0a34a' },
   owners: ['Tele-sales', 'Agency, Mumbai', 'Agency, Lucknow', 'Bank partner desk', 'Renewals team'], places: { label: 'City', list: ['Mumbai', 'Lucknow', 'Ahmedabad', 'Kolkata', 'Kochi', 'Bhopal'] }, span: 2100,
   journeys: [

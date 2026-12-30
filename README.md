@@ -5,10 +5,10 @@ Each CRM follows a person from first enquiry to loyal customer, reminds the team
 | Industry | Live demo | When a sale really counts | A good ending that looks like churn |
 |---|---|---|---|
 | Retail bank | [bank-crm-demo](https://bank-crm-demo.vercel.app) | Three payments made by the customer, not an account opened | Loan paid off early |
-| Insurance | [insurance-crm-demo](https://insurance-crm-demo.vercel.app) | The 30-day return window has passed | Covered by a new employer |
-| Wealth management | [wealth-crm-demo](https://wealth-crm-demo.vercel.app) | Three monthly instalments paid | The goal was reached |
+| Insurance | [insurance-company-crm-demo](https://insurance-company-crm-demo.vercel.app) | The 30-day return window has passed | Covered by a new employer |
+| Wealth management | [wealth-management-crm-demo](https://wealth-management-crm-demo.vercel.app) | Three monthly instalments paid | The goal was reached |
 | Consumer goods | [consumer-crm-demo](https://consumer-crm-demo.vercel.app) | Delivered and past the return period | Buys the brand on a quick-delivery app |
-| Hospital | [hospital-crm-demo](https://hospital-crm-demo.vercel.app) | Came back for the follow-up the doctor asked for | Recovered |
+| Hospital | [hospital-patient-crm-demo](https://hospital-patient-crm-demo.vercel.app) | Came back for the follow-up the doctor asked for | Recovered |
 | Restaurants | [restaurant-crm-demo](https://restaurant-crm-demo.vercel.app) | Paid, and we know who they are | Moved to another city |
 
 No sign-in is needed. Every visitor gets a private copy with invented people, which clears within two hours.

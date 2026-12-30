@@ -1,7 +1,7 @@
 import { d, loss, team, tell, type Industry } from '../types.ts'
 import { google, meta, noAnswer, privacy, reply, wrong } from './shared.ts'
 export const hospital: Industry = {
-  key: 'hospital', name: 'Hospital', app: 'Hospital CRM', host: 'hospital-crm-demo', line: 'Patients who go missing between advice and treatment are a care problem first and a revenue problem second.',
+  key: 'hospital', name: 'Hospital', app: 'Hospital CRM', host: 'hospital-patient-crm-demo', line: 'Patients who go missing between advice and treatment are a care problem first and a revenue problem second.',
   person: 'patient', people: 'patients', colour: { main: '#2b8fb8', deep: '#0d4f6b', pale: '#e5f3f9', go: '#8ccf9a' },
   owners: ['Appointment desk', 'Patient counsellor', 'Insurance desk', 'Care coordinator'], places: { label: 'Area', list: ['Within 5 km', '5 to 15 km', 'Rest of the city', 'Another town'] }, span: 520,
   journeys: [
