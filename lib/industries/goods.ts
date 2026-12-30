@@ -2,7 +2,7 @@ import { d, loss, team, tell, type Industry } from '../types.ts'
 import { meta, google, privacy, wrong } from './shared.ts'
 export const goods: Industry = {
   key: 'goods', name: 'Consumer goods brand', app: 'Consumer Goods CRM', host: 'consumer-crm-demo', line: 'Most of your buyers are strangers, because the shop or the app knows them and you do not. The first job is to learn who they are.',
-  person: 'shopper', people: 'shoppers', colour: { main: '#d9604c', deep: '#8c2f20', pale: '#fcece8', go: '#f4bd4f' },
+  person: 'shopper', people: 'shoppers', colour: { main: '#5b9440', deep: '#2f5a1b', pale: '#ebf5e5', go: '#f4bd4f' },
   owners: ['Online store team', 'Customer care', 'Field team, West', 'Field team, North'], places: { label: 'City type', list: ['Big metro', 'Large city', 'Small city', 'Town'] }, span: 480,
   journeys: [
     { key: 'online', name: 'Own online store', about: 'From a saved number to a parcel that is kept', worth: 'Order value', value: [350, 3200], share: 3,
