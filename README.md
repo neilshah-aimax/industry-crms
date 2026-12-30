@@ -11,7 +11,7 @@ Each CRM follows a person from first enquiry to loyal customer, reminds the team
 | Hospital | [hospital-patient-crm-demo](https://hospital-patient-crm-demo.vercel.app) | Came back for the follow-up the doctor asked for | Recovered |
 | Restaurants | [restaurant-crm-demo](https://restaurant-crm-demo.vercel.app) | Paid, and we know who they are | Moved to another city |
 
-No sign-in is needed. Every visitor gets a private copy with invented people, which clears within two hours.
+The six share one site and one set of code. No sign-in is needed. Every visitor gets a private copy with invented people, which clears within two hours.
 
 ## What to try
 
